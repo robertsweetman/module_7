@@ -11,6 +11,7 @@ extra-watch-dirs = ["images"]
 command = "mdbook-mermaid"
 
 [output.html]
-additional-js = ["mermaid-init.js", "mermaid.min.js"]
+additional-js = ["mermaid-init.js", "mermaid.min.js", "a11y.js"]
+additional-css = ["a11y.css"]
 default-theme = "Rust"
 no-section-label = true
