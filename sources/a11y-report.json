@@ -1,0 +1,316 @@
+{
+  "1_quality_diagnosis.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "count": 3,
+      "examples": [
+        {
+          "target": ".active",
+          "html": "<a href=\"1_quality_diagnosis.html\" class=\"active\" tabindex=\"0\">Quality Diagnosis</a>"
+        },
+        {
+          "target": ".header-in-summary[href$=\"#current-quality-gaps\"]",
+          "html": "<a href=\"#current-quality-gaps\" class=\"header-in-summary\">Current Quality Gaps</a>"
+        },
+        {
+          "target": ".header-in-summary[href$=\"#application-testing-gaps\"]",
+          "html": "<a href=\"#application-testing-gaps\" class=\"header-in-summary\">Application testing gaps</a>"
+        }
+      ]
+    }
+  ],
+  "2_design_evaluation_and_architectural_decisions.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    }
+  ],
+  "3_testing_strategy_and_implementation.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "count": 4,
+      "examples": [
+        {
+          "target": ".active",
+          "html": "<a href=\"3_testing_strategy_and_implementation.html\" class=\"active\" tabindex=\"0\">Testing Strategy and Implementation</a>"
+        },
+        {
+          "target": ".current-header",
+          "html": "<a href=\"#testing-strategy\" class=\"header-in-summary current-header\">Testing strategy</a>"
+        },
+        {
+          "target": ".header-in-summary[href$=\"#limitations-in-coverage\"]",
+          "html": "<a href=\"#limitations-in-coverage\" class=\"header-in-summary\">Limitations in coverage</a>"
+        },
+        {
+          "target": ".header-in-summary[href$=\"#client-mobile-devices\"]",
+          "html": "<a href=\"#client-mobile-devices\" class=\"header-in-summary\">Client mobile devices</a>"
+        }
+      ]
+    }
+  ],
+  "4_stakeholder_communication_and_professional_practice.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "li:nth-child(2) > a",
+          "html": "<a href=\"3_testing_strategy_and_implementation.html\">Testing Strategy and Implementation</a>"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "count": 3,
+      "examples": [
+        {
+          "target": ".header-in-summary[href$=\"#positive-impacts\"]",
+          "html": "<a href=\"#positive-impacts\" class=\"header-in-summary\">Positive impacts</a>"
+        },
+        {
+          "target": ".on-this-page > .section > .header-item.expanded:nth-child(2) > .chapter-link-wrapper > .header-in-summary",
+          "html": "<a href=\"#four-stage-ai-assisted-lifecycle\" class=\"header-in-summary\">Four-stage AI-assisted lifecycle</a>"
+        },
+        {
+          "target": ".header-in-summary[href=\"#what-i-would-do-differently\"]",
+          "html": "<a href=\"#what-i-would-do-differently\" class=\"header-in-summary\">What I would do differently</a>"
+        }
+      ]
+    }
+  ],
+  "5_critical_evaluation_and_recommendations.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "count": 2,
+      "examples": [
+        {
+          "target": ".active",
+          "html": "<a href=\"5_critical_evaluation_and_recommendations.html\" class=\"active\" tabindex=\"0\">Critical Evaluation and Recommendations</a>"
+        },
+        {
+          "target": ".current-header",
+          "html": "<a href=\"#downsides-to-the-introduction-of-ai\" class=\"header-in-summary current-header\">Downsides to the introduction of AI</a>"
+        }
+      ]
+    }
+  ],
+  "index.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+      "count": 3,
+      "examples": [
+        {
+          "target": ".active",
+          "html": "<a href=\"1_quality_diagnosis.html\" class=\"active\" tabindex=\"0\">Quality Diagnosis</a>"
+        },
+        {
+          "target": ".header-in-summary[href$=\"#current-quality-gaps\"]",
+          "html": "<a href=\"#current-quality-gaps\" class=\"header-in-summary\">Current Quality Gaps</a>"
+        },
+        {
+          "target": ".header-in-summary[href$=\"#application-testing-gaps\"]",
+          "html": "<a href=\"#application-testing-gaps\" class=\"header-in-summary\">Application testing gaps</a>"
+        }
+      ]
+    }
+  ],
+  "references.html": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": "critical",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-allowed-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=playwright",
+      "count": 1,
+      "examples": [
+        {
+          "target": "#mdbook-sidebar-toggle",
+          "html": "<label id=\"mdbook-sidebar-toggle\" class=\"icon-button\" for=\"mdbook-sidebar-toggle-anchor\" title=\"Toggle Table of Contents\" aria-label=\"Toggle Table of Contents\" aria-controls=\"mdbook-sidebar\" aria-expa"
+        }
+      ]
+    }
+  ]
+}
